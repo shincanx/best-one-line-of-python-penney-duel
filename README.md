@@ -1,3 +1,7 @@
+[![make.fun · u-mfnakmal-best-one-line-of-python-04eb5875](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/shincanx/best-one-line-of-python-penney-duel/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/shincanx/best-one-line-of-python-penney-duel/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+
 # Penney's Game in One Line: Second Move Beats First
 
 [![make.fun bounty](https://img.shields.io/badge/make.fun-Best%20One%20Line%20of%20Python-blue)](https://make.fun/c/u-mfnakmal-best-one-line-of-python-04eb5875)
